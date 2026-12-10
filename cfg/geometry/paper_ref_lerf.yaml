@@ -1,0 +1,10 @@
+# Reconstruction settings used by the pre-GeoSVR OpenVoxel launcher.
+regularizer:
+  lambda_normal_dmean: 0.001
+  lambda_normal_dmed: 0.001
+  lambda_ascending: 0.01
+  lambda_sparse_depth: 0.01
+  lambda_depthanythingv2: 0.25
+  lambda_mast3r_metric_depth: 0.02
+  mast3r_metric_depth_end: 10000
+

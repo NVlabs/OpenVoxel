@@ -1,0 +1,37 @@
+OpenVoxel
+Copyright (c) 2025-2026 NVIDIA CORPORATION & AFFILIATES.
+All rights reserved.
+
+OpenVoxel incorporates and modifies portions of SVRaster. The complete
+SVRaster license is provided in LICENSES/SVRASTER-LICENSE.md. Files originating
+from or derived from SVRaster retain their original copyright and license
+notices.
+
+SVRaster itself contains portions originating from the Inria and Max Planck
+Institut for Informatik gaussian-splatting and diff-gaussian-rasterization
+projects. In OpenVoxel, those portions are interwoven with the inherited
+SVRaster training pipeline, renderer bindings, and CUDA implementation rather
+than distributed as a separable dependency or standalone submodule. Those
+files and derivative portions remain subject to the license in
+LICENSE_inria.md and retain their original source-file notices. A mapping and
+additional provenance details are provided in ATTRIBUTIONS.md.
+
+src/automatic_mask_generator_ours.py is adapted from Meta Platforms, Inc.'s
+Segment Anything automatic mask generator. The adapted portions remain subject
+to the Apache License, Version 2.0, reproduced in LICENSES/APACHE-2.0.txt.
+
+The patch-normalized depth-loss helpers in src/utils/loss_utils.py adapt
+GeoSVR functionality with DNGaussian lineage. The upstream Inria source-file
+notice is reproduced next to the affected helper block, and the inspected
+DNGaussian repository license is reproduced in LICENSES/DNGAUSSIAN-LICENSE.md.
+See ATTRIBUTIONS.md for the function mapping, inspected revisions, and scope
+of the provenance comparison.
+
+Additional acknowledgements and license information are listed in
+ATTRIBUTIONS.md. Source-file notices control where they identify more specific
+authorship or terms.
+
+Model weights, datasets, downloaded repositories, and generated artifacts are
+not distributed as part of the OpenVoxel source release unless expressly
+identified otherwise. Obtaining or using such external material is subject to
+its own license and terms.

@@ -1,0 +1,15 @@
+# Release SAM2 parameters. Adjust only by visual mask inspection.
+seed: 30678
+points_per_side: 32
+points_per_batch: 256
+pred_iou_thresh: 0.7
+stability_score_thresh: 0.92
+stability_score_offset: 1.0
+crop_n_layers: 1
+box_nms_thresh: 0.3
+crop_n_points_downscale_factor: 2
+min_mask_region_area: 16
+use_m2m: false
+resume: false
+save_colored_preview: true
+save_individual_masks: false

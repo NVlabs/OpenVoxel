@@ -1,0 +1,15 @@
+# Experimental extension of geosvr_ref_lerf.yaml.
+# Pass both files to --cfg_files, in this order. DA3 is intentionally opt-in:
+# it changes the paper's original DA2/MASt3R prior configuration.
+regularizer:
+  lambda_depthanythingv3: 0.05
+  depthanythingv3_model_id: depth-anything/DA3-BASE
+  # User-provided local snapshot; no automatic model downloads.
+  depthanythingv3_model_path: ""
+  depthanythingv3_process_res: 504
+  depthanythingv3_chunk_size: 16
+  depthanythingv3_from: 3000
+  depthanythingv3_end: 16000
+  depthanythingv3_end_mult: 0.1
+  depthanythingv3_power_level_uncertainty: 1.0
+

@@ -1,0 +1,32 @@
+# Shared geometry profile for all Ref-LERF scenes.
+#
+# This ports the compatible GeoSVR additions without changing OpenVoxel's
+# grouping/captioning/retrieval logic. Reconstruction uses all registered RGB
+# images and cameras, including later query views. It does not use referring
+# expressions or annotated masks.
+regularizer:
+  lambda_depthanythingv2: 0.1
+  depthanythingv2_from: 1000
+  depthanythingv2_end: 20000
+  depthanythingv2_end_mult: 0.05
+  enable_da2_uncertainty: true
+  level_uncertainty_from: 2000
+  power_level_uncertainty: 1.0
+
+  lambda_mast3r_metric_depth: 0.02
+  mast3r_metric_depth_from: 3000
+  mast3r_metric_depth_end: 10000
+
+  lambda_normal_dmean: 0.001
+  lambda_normal_dmed: 0.001
+  lambda_ascending: 0.01
+  lambda_sparse_depth: 0.01
+
+  # GeoSVR's mip-NeRF 360 settings are the closest upstream starting point
+  # for outward-facing Ref-LERF captures.
+  lambda_rectify: 0.00001
+  rectify_from: 5000
+  lambda_scaling_penalty: 0.000001
+  scaling_penalty_from: 1000
+  scaling_penalty_end: 18000
+

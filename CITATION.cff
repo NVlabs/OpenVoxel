@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use OpenVoxel, please cite the CVPR 2026 paper."
+title: "OpenVoxel: Training-Free Grouping and Captioning Voxels for Open-Vocabulary 3D Scene Understanding"
+type: software
+authors:
+  - family-names: Huang
+    given-names: Sheng-Yu
+  - family-names: Choe
+    given-names: Jaesung
+  - family-names: Wang
+    given-names: Yu-Chiang Frank
+  - family-names: Sun
+    given-names: Cheng
+identifiers:
+  - type: doi
+    value: 10.48550/arXiv.2601.09575
+    description: arXiv preprint DOI
+preferred-citation:
+  type: conference-paper
+  title: "OpenVoxel: Training-Free Grouping and Captioning Voxels for Open-Vocabulary 3D Scene Understanding"
+  authors:
+    - family-names: Huang
+      given-names: Sheng-Yu
+    - family-names: Choe
+      given-names: Jaesung
+    - family-names: Wang
+      given-names: Yu-Chiang Frank
+    - family-names: Sun
+      given-names: Cheng
+  collection-title: "Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition"
+  year: 2026

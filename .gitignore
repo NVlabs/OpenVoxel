@@ -1,0 +1,94 @@
+# -----------------------------------------------------------------------------
+# OpenVoxel runtime data and experiment artifacts
+# -----------------------------------------------------------------------------
+datasets
+outputs
+logs
+runs
+wandb/
+/assets/caption_refine_example/*/*.mp4
+scripts/example_*/
+scripts/*_demos_*/
+*_demos_sam_label_hough_voting_single_view/
+*.log
+slurm-*.out
+events.out.tfevents.*
+.codex_autorun*
+
+# Local model repositories, downloaded weights, and checkpoints
+third_party/
+checkpoints/
+pretrain/
+.cache/
+*.ckpt
+*.pth
+*.pt
+*.safetensors
+*.sqsh
+
+# -----------------------------------------------------------------------------
+# Python environments, caches, tests, and packaging
+# -----------------------------------------------------------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+.venv/
+venv/
+env/
+.conda/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.hypothesis/
+.tox/
+.nox/
+.coverage
+.coverage.*
+coverage.xml
+htmlcov/
+.ipynb_checkpoints/
+build/
+dist/
+.eggs/
+*.egg
+*.egg-info/
+pip-wheel-metadata/
+
+# Native/CUDA build products
+cuda/build/
+CMakeCache.txt
+CMakeFiles/
+cmake-build-*/
+*.a
+*.o
+*.obj
+*.so
+*.dylib
+*.dll
+
+# -----------------------------------------------------------------------------
+# Local configuration, credentials, tools, and editor/OS files
+# -----------------------------------------------------------------------------
+.env
+.env.*
+!.env.example
+.agents/
+.codex/
+.vscode/
+.idea/
+*.code-workspace
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# Temporary profiler/debug output
+*.tmp
+*.temp
+*.trace
+*.prof
+
+# User-managed optional RMBG model and custom code
+/third_party/RMBG-2.0/

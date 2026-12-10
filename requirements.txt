@@ -1,0 +1,31 @@
+# Install a CUDA-compatible torch/torchvision build before this file.
+torch
+torchvision
+numpy
+einops
+opencv-python
+yacs
+PyYAML
+tqdm
+natsort
+pillow
+imageio
+imageio-ffmpeg
+scipy
+matplotlib
+ipython
+scikit-image
+shapely
+trimesh==4.0.4
+open3d==0.18.0
+gpytoolbox
+lpips
+pytorch-msssim
+accelerate
+av
+gradio==6.22.0
+transformers==5.15.0
+qwen-vl-utils==0.0.14
+fused-ssim @ git+https://github.com/rahul-goel/fused-ssim.git@a7c48d6dd7ac6dc39a7958c7c4452e0b10418f38
+SAM-2 @ git+https://github.com/facebookresearch/sam2.git@2b90b9f5ceec907a1c18123530e92e794ad901a4
+git+https://github.com/NVlabs/describe-anything@153ad3d33c29324e9197f565547c6bc8500da02d

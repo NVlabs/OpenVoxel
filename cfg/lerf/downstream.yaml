@@ -1,0 +1,49 @@
+# One shared downstream configuration for every Ref-LERF scene.
+# Only SAM2 and grouping configurations may be scene-specific.
+captioning:
+  model_path: nvidia/DAM-3B-Video
+  model_revision: 6bcfdb647af92d7fbbedc2343f1efe661caf01ab
+  prompt_variant: no_icl
+  prompt_mode: focal_prompt
+  conv_mode: v1
+  temperature: 0.0
+  top_p: 1.0
+  num_beams: 1
+  no_repeat_ngram_size: 3
+  repetition_penalty: 1.025
+
+visual_prompt:
+  # Shared release value. This is the minimum that retains valid rare groups;
+  # downstream candidate gating controls ambiguity without scene exceptions.
+  min_visible_frames: 10
+  # DAM and Qwen consume eight uniformly selected valid frame-mask pairs. Full
+  # per-frame debug streams are optional and needlessly large for a release run.
+  write_full_streams: false
+
+reasoning:
+  model: Qwen/Qwen3-VL-8B-Instruct
+  model_revision: 0c351dd01ed87e9c1b53cbc748cba10e6187ff3b
+  do_sample: false
+  num_beams: 1
+  max_new_tokens: 512
+
+query_rephrase:
+  model: Qwen/Qwen3-VL-8B-Instruct
+  model_revision: 0c351dd01ed87e9c1b53cbc748cba10e6187ff3b
+  # Paper-supported modes: false = query only; true = query + target-view RGB.
+  # CLI flags --query-image/--no-query-image override this for one run.
+  use_query_image: true
+  do_sample: false
+  num_beams: 1
+  max_new_tokens: 64
+
+retrieval:
+  model: Qwen/Qwen3-VL-8B-Instruct
+  model_revision: 0c351dd01ed87e9c1b53cbc748cba10e6187ff3b
+  # Release default: caption-first retrieval, with the query image attached
+  # only when the canonical head remains a broad visual class.
+  use_view_image: true
+  adaptive_view_image: true
+  do_sample: false
+  num_beams: 1
+  max_new_tokens: 256

@@ -1,0 +1,71 @@
+[
+  {
+    "scene": "figurines",
+    "view": "frame_00097",
+    "keyframes": [
+      "frame_00106",
+      "frame_00104",
+      "frame_00097"
+    ],
+    "queries": [
+      7,
+      0,
+      14
+    ]
+  },
+  {
+    "scene": "ramen",
+    "view": "frame_00119",
+    "keyframes": [
+      "frame_00090",
+      "frame_00091",
+      "frame_00092",
+      "frame_00128",
+      "frame_00127",
+      "frame_00126"
+    ],
+    "queries": [
+      0,
+      5,
+      10
+    ]
+  },
+  {
+    "scene": "teatime",
+    "view": "frame_00002",
+    "keyframes": [
+      "frame_00001",
+      "frame_00014",
+      "frame_00010",
+      "frame_00021",
+      "frame_00017"
+    ],
+    "queries": [
+      1,
+      4,
+      7
+    ]
+  },
+  {
+    "scene": "waldo_kitchen",
+    "view": "frame_00035",
+    "keyframes": [
+      "frame_00112",
+      "frame_00113",
+      "frame_00047",
+      "frame_00148",
+      "frame_00146"
+    ],
+    "queries": [
+      1,
+      {
+        "view": "frame_00019",
+        "ordinal": 3
+      },
+      {
+        "view": "frame_00162",
+        "ordinal": 1
+      }
+    ]
+  }
+]
